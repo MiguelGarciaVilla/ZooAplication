@@ -15,7 +15,7 @@ public class Dog extends Animal {
     }
 
     public String makeSound(){
-        return "Hola bebe como estas";
+        return "Guau";
     }
 
 
